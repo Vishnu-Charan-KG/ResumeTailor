@@ -1,0 +1,42 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f7f6f3;
+  --surface: #ffffff;
+  --surface-2: #f0efe9;
+  --border: #e2e0d8;
+  --border-strong: #c8c6bc;
+  --text-primary: #1a1917;
+  --text-secondary: #6b6960;
+  --text-muted: #a09e97;
+  --accent: #2d5be3;
+  --accent-bg: #eef1fd;
+  --accent-border: #c5d0f7;
+  --success: #1a7a52;
+  --success-bg: #edf7f2;
+  --danger: #c0392b;
+  --danger-bg: #fdf0ee;
+  --warning: #a05c00;
+  --warning-bg: #fef6e4;
+  --radius: 8px;
+  --radius-lg: 14px;
+  --font: 'Inter', system-ui, sans-serif;
+  --font-display: 'DM Serif Display', Georgia, serif;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text-primary);
+  min-height: 100vh;
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+button { font-family: var(--font); cursor: pointer; }
+textarea { font-family: var(--font); }
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
